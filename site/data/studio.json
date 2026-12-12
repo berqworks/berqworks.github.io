@@ -3,11 +3,11 @@
   "email": "berqworks@gmail.com",
   "intro": {
     "en": [
-      "BerqWorks is an independent studio that makes games and apps. Every step, from the first sketch to the store listing, happens at the same desk. Three Android games are on the way: a calm mahjong solitaire for grown-ups, a picture puzzle for children aged 3 to 8, and a sorting puzzle that brings faded scenes back to color.",
+      "BerqWorks is an independent studio that makes games and apps. Every step, from the first sketch to the store listing, happens at the same desk. There are three Android games so far. Tile Swap, a picture puzzle for children aged 3 to 8, is out on Google Play. A calm mahjong solitaire for grown-ups and a sorting puzzle that brings faded scenes back to color are on the way.",
       "None of them has a clock you can lose to. Every puzzle has a solution, and when you're stuck, the game tells you so."
     ],
     "tr": [
-      "BerqWorks oyun ve uygulama yapan bağımsız bir stüdyo. Fikirden tasarıma, koddan mağazaya kadar her adım aynı masada atılıyor. Şu an üç Android oyunu yayına hazırlanıyor: yetişkinler için sakin bir mahjong, 3–8 yaş arası çocuklar için bir resim yapbozu ve solmuş sahneleri yeniden renklendiren bir sıralama bulmacası.",
+      "BerqWorks oyun ve uygulama yapan bağımsız bir stüdyo. Fikirden tasarıma, koddan mağazaya kadar her adım aynı masada atılıyor. Şimdiye kadar üç Android oyunu var. 3–8 yaş arası çocuklar için resim yapbozu Tile Swap, Google Play'de yayında. Yetişkinler için sakin bir mahjong ile solmuş sahneleri yeniden renklendiren bir sıralama bulmacası da yolda.",
       "Bu oyunların hiçbirinde süreye karşı yarışıp kaybetmezsin. Her bulmacanın bir çözümü var. Takıldığında oyun bunu açıkça söylüyor."
     ]
   },
@@ -17,6 +17,7 @@
   },
   "labels": {
     "coming_soon_row": {"en": "Coming soon · Android", "tr": "Yakında · Android"},
+    "on_play_row": {"en": "On Google Play · Android", "tr": "Google Play'de · Android"},
     "meet": {"en": "Meet the game →", "tr": "Oyunu tanı →"},
     "coming_soon_play": {"en": "Coming soon to Google Play", "tr": "Yakında Google Play'de"},
     "get_on_play": {"en": "Get it on Google Play", "tr": "Google Play'den indir"},

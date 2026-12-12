@@ -12,7 +12,7 @@ def _game_row(site: dict, game: dict, lang: str, side: str) -> str:
     theme = game["theme"]
     style = (f"--bg:{theme['bg']};--bg2:{theme['bg2'] or theme['bg']};--fg:{theme['fg']};"
              f"--accent:{theme['accent']};--heading-font:{HEADING_FONTS[game['heading_font']]}")
-    meta = t(labels["coming_soon_row"], lang)
+    meta = t(labels["on_play_row" if game.get("play_url") else "coming_soon_row"], lang)
     if game.get("age_row"):
         meta += " · " + t(game["age_row"], lang)
     icon = f"/assets/media/{game['id']}/{game['media']['icon']}"
